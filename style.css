@@ -1,0 +1,11 @@
+body{
+    background: darkgreen;
+}
+h1{
+    color: lightpink;
+    text-align: center;
+    background: black;
+}
+p{
+    background: red;
+}

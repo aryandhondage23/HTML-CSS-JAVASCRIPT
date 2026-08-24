@@ -1,0 +1,28 @@
+body{
+    background: lightyellow;
+}
+h2{
+    background: darkgreen;
+    color: antiquewhite;
+    margin-left: 40px;
+    margin-top: 55px;
+    margin-right: 50PX;
+
+}
+
+p{
+  background: darkorange;
+  margin-right: 40px;
+  padding-right: 5px;
+  padding-top: 30px;
+  border: 4px dashed blue;
+  transition: 1s;
+}
+
+p:hover{
+    background: black;
+    color: yellow;
+    border-radius: 60px;
+    font-size: 70px;
+    cursor: pointer;
+}

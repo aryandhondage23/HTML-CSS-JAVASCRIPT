@@ -1,0 +1,36 @@
+body {
+    background: yellow;
+    color: black;
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+body.night {
+    background: black;
+    color: white;
+}
+
+button {
+    font-size: 2rem;
+    padding: 0.8rem 1.2rem;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    background: white;
+    color: black;
+    transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+button:focus {
+    outline: 2px solid #fff;
+}

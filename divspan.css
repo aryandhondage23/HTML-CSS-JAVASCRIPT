@@ -1,0 +1,9 @@
+div{
+    background: red;
+}
+
+span{
+    background: blue;
+    display: inline-block;
+    height: 20px;
+}
